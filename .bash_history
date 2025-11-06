@@ -108,3 +108,20 @@ ls
 sudo systemctl restart apache2
 sudo apt update -y
 history
+sudo apt update -y
+ls
+ls -la
+sudo git init
+sudo git add .
+sudo git init
+sudo git add .
+sudo git commit -m "abc"
+sudo git remote add origin git@github.com:umadaaksha/abc.git
+sudo git branch -M main
+sudo git push -u origin main
+ls -al ~/.ssh
+sudo ssh-keygen -t ed25519 -C "umasigmaconstellation@gmail.com"
+sudo cat /root/.ssh/id_ed25519.pub
+sudo git push -u origin main
+sudo git clone https://github.com/umadaaksha/abc.git
+ls
